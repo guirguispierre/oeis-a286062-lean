@@ -111,4 +111,4 @@ a(6) = 146
 
 A286062 currently says “see A286939”, but A286939 is the fixed point for the different rule `1 -> 000`. The fixed point for the rule in this proof, `1 -> 011`, is A286059; A286059 explicitly conjectures that its iteration lengths are A286062.
 
-This repository makes the proof public and reproducible. It does not by itself update the OEIS entry or constitute peer review.
+This repository makes the proof public and reproducible. A correction and proof note was emailed to the OEIS administrators on November 26, 2026; the published entries remain unchanged until editorial review.
